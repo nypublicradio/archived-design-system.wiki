@@ -5,5 +5,5 @@
 * Increase velocity by reducing inefficiencies
 
 # Traits of our design system
-* Easy to use and understand to other teams: technology, marketing
+* Easy to use and understand for everyone including other teams: technology, marketing
 * Easy to update and maintain 
